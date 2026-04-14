@@ -1,0 +1,23 @@
+{
+  "name": "freecodecamp-express-and-node",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayushsindal-coditas/freecodecamp-express-and-node.git"
+  },
+  "keywords": [],
+  "author": "ayush sindal",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ayushsindal-coditas/freecodecamp-express-and-node/issues"
+  },
+  "homepage": "https://github.com/ayushsindal-coditas/freecodecamp-express-and-node#readme",
+  "description": "project information",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
+}

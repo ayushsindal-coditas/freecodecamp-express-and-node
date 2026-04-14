@@ -1,0 +1,1 @@
+Here is the result : this text is from first.txt,this text is from second.txt

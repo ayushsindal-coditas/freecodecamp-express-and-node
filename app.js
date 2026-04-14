@@ -1,8 +1,7 @@
+const http = require('http');
+const server = http.createServer((req,res)=>{
+res.write('welcome to our home page');
+res.end()
+})
 
-const sayhi=require('./utils')
-const names=require('./names')
-
-
-sayhi.sayhi("susan")
-sayhi.sayhi(names.peter)
-sayhi.sayhi(names.john);
+server.listen(5000);
